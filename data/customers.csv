@@ -1,0 +1,9 @@
+customer_id,customer_name,city,segment
+C001,Aarav Shah,Mumbai,Retail
+C002,Diya Patel,Pune,Retail
+C003,Kabir Mehta,Delhi,Premium
+C004,Anaya Rao,Bengaluru,Premium
+C005,Vivaan Joshi,Hyderabad,Retail
+C006,Ira Nair,Chennai,Business
+C007,Reyansh Gupta,Jaipur,Retail
+C008,Myra Desai,Ahmedabad,Business
